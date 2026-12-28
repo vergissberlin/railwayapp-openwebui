@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/vergissberlin/railwayapp-openwebui/compare/railwayapp-openwebui-v0.2.4...railwayapp-openwebui-v0.2.5) (2026-12-28)
+
+
+### Chores
+
+* **deps:** update ghcr.io/open-webui/open-webui docker tag to v0.14.3 ([#12](https://github.com/vergissberlin/railwayapp-openwebui/issues/12)) ([c9c9434](https://github.com/vergissberlin/railwayapp-openwebui/commit/c9c94345e1497bcf959dd45e9f5fdee6449c1fa8))
+
 ## [0.2.4](https://github.com/vergissberlin/railwayapp-openwebui/compare/railwayapp-openwebui-v0.2.3...railwayapp-openwebui-v0.2.4) (2026-11-09)
 
 
